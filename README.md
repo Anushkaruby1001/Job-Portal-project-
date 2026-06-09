@@ -120,36 +120,30 @@ npm run dev
 
 ## User Roles
 ### Job Seeker
-```bash
 -Register/Login
 -Update Profile
 -Upload Resume
 -Search Jobs
 -Apply for Jobs
-```
+
 ### Recruiter
-```bash
 -Register/Login
 -Create Company
 -Post Jobs
 -Manage Jobs
 -View Applicants
-```
 
 ## Future Enhancements
-```bash
 -Email Notifications
 -Interview Scheduling
 -Resume Parsing
 -Job Recommendations using AI
 -Real-Time Chat between Recruiters and Candidates
-```
 
 ## Learning Outcomes
 
 ### Through this project, I gained practical experience in:
 
-```bash
 -Full Stack Web Development
 -REST API Development
 -Authentication and Authorization
@@ -157,7 +151,7 @@ npm run dev
 -MongoDB Database Design
 -Cloudinary Integration
 -Frontend Routing and Protected Routes
-```
+
 ## Screenshots
 
 ### Home Page
