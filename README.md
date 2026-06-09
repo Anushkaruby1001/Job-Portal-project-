@@ -87,54 +87,69 @@ Job-Portal/
 ## Installation
 
 ### Clone the Repository
+```bash
 git clone <repository-url>
 cd Job-Portal
+```
 
 ## Backend Setup
+```bash
 cd backend
 npm install
+```
 
 - Create a .env file and add:
+```bash
 PORT=8000
 MONGO_URI=your_mongodb_connection_string
 SECRET_KEY=your_jwt_secret
 CLOUD_NAME=your_cloudinary_name
 API_KEY=your_cloudinary_api_key
 API_SECRET=your_cloudinary_api_secret
+```
 
 ## Run Backend:
 npm run dev
 
 ## Frontend Setup:
+```bash
 cd frontend
 npm install
 npm run dev
+```
 
 ## User Roles
 ### Job Seeker
+```bash
 Register/Login
 Update Profile
 Upload Resume
 Search Jobs
 Apply for Jobs
+```
 ### Recruiter
+```bash
 Register/Login
 Create Company
 Post Jobs
 Manage Jobs
 View Applicants
+```
 
 ## Future Enhancements
+```bash
 Email Notifications
 Interview Scheduling
 Resume Parsing
 Job Recommendations using AI
 Real-Time Chat between Recruiters and Candidates
+```
 
 ## Learning Outcomes
 
 ### Through this project, I gained practical experience in:
 
+```bash
 Full Stack Web Development
 REST API Development
 Authentication and Authorization
@@ -142,6 +157,7 @@ State Management using Redux
 MongoDB Database Design
 Cloudinary Integration
 Frontend Routing and Protected Routes
+```
 ## Screenshots
 
 ### Home Page
