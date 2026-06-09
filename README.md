@@ -120,11 +120,11 @@ npm run dev
 
 ## User Roles
 ### Job Seeker
--Register/Login
--Update Profile
--Upload Resume
--Search Jobs
--Apply for Jobs
+- Register/Login
+- Update Profile
+- Upload Resume
+- Search Jobs
+- Apply for Jobs
 
 ### Recruiter
 -Register/Login
