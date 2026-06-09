@@ -127,30 +127,30 @@ npm run dev
 - Apply for Jobs
 
 ### Recruiter
--Register/Login
--Create Company
--Post Jobs
--Manage Jobs
--View Applicants
+- Register/Login
+- Create Company
+- Post Jobs
+- Manage Jobs
+- View Applicants
 
 ## Future Enhancements
--Email Notifications
--Interview Scheduling
--Resume Parsing
--Job Recommendations using AI
--Real-Time Chat between Recruiters and Candidates
+- Email Notifications
+- Interview Scheduling
+- Resume Parsing
+- Job Recommendations using AI
+- Real-Time Chat between Recruiters and Candidates
 
 ## Learning Outcomes
 
 ### Through this project, I gained practical experience in:
 
--Full Stack Web Development
--REST API Development
--Authentication and Authorization
--State Management using Redux
--MongoDB Database Design
--Cloudinary Integration
--Frontend Routing and Protected Routes
+- Full Stack Web Development
+- REST API Development
+- Authentication and Authorization
+- State Management using Redux
+- MongoDB Database Design
+- Cloudinary Integration
+- Frontend Routing and Protected Routes
 
 ## Screenshots
 
